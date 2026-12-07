@@ -71,6 +71,7 @@ cc_library {
         "//external/bpftool:__subpackages__",
         "//external/bsdiff:__subpackages__",
         "//external/dwarves:__subpackages__",
+        "//external/rsync",
         "//external/elfutils:__subpackages__",
         "//external/libbpf:__subpackages__",
         "//external/mesa3d:__subpackages__",
